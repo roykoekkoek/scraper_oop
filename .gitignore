@@ -1,6 +1,9 @@
 .venv
 .env
 __pycache__/
+*.egg-info
+egg-info/
+.pytest_cache/
 
 # Ignore SQLite databases
 *.db
