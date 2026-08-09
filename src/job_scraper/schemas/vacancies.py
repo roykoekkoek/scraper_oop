@@ -1,4 +1,3 @@
-## TODO: Make schemas related to vacancies
 from typing import Optional
 from pydantic import BaseModel
 
@@ -20,3 +19,14 @@ class Vacancy(BaseModel):
     description: str
     experience_years: Optional[int]
     city: str
+
+class VacancyCreate(BaseModel):
+    external_id: str
+    company: str
+    salary_bottom: Optional[int]
+    salary_top: Optional[int]
+    salary: int
+    description: str
+    experience_years: Optional[int]
+    city: str
+
