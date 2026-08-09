@@ -13,6 +13,6 @@ class Vacancy(Base):
     salary_bottom: Mapped[int | None]
     salary_top: Mapped[int | None]
     salary: Mapped[int]
-    description: Mapped[int]
+    description: Mapped[str]
     experience_years: Mapped[int | None]
-    city: Mapped[int]
+    city: Mapped[str]

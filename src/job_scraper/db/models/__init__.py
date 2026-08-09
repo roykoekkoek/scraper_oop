@@ -1,0 +1,1 @@
+from job_scraper.db.models.vacancy import Vacancy
